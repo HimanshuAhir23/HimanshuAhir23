@@ -23,27 +23,17 @@ jobs:
               user(login: $login) {
                 contributionsCollection {
                   contributionCalendar {
-                    weeks { contributionDays { date weekday contributionCount contributionLevel } }
+                    weeks { contributionDays { weekday contributionCount contributionLevel } }
                   }
                 }
               }
             }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' > weeks.json
-      - name: Draw streaks and animate a snake through active days
+      - name: Animate a snake through active days
         shell: python
         run: |
           import json
-          from datetime import date, timedelta
           weeks = json.load(open('weeks.json'))
           cells = {(x,d['weekday']):d for x,w in enumerate(weeks) for d in w['contributionDays']}
-          days = sorted(d['date'] for d in cells.values() if d['contributionCount'])
-          end = date.fromisoformat(max(d['date'] for d in cells.values()))
-          prev, run, best = None, 0, 0
-          for s in days:
-              day = date.fromisoformat(s)
-              run = run+1 if prev == day-timedelta(days=1) else 1
-              best, prev = max(best,run), day
-          if not prev or (end-prev).days > 1:
-              run = 0
           # Visit the closest remaining contribution, eating any dots on the way.
           todo = {p for p,d in cells.items() if d['contributionCount']}
           x,y = -2,3
@@ -64,24 +54,18 @@ jobs:
               path.append((x,y))
           steps = len(path)-1
           duration = max(12,round(steps*.085,2))
-          out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">',
-                 '<rect width="900" height="220" rx="16" fill="#0b172a"/>',
-                 '<g text-anchor="middle" font-family="Verdana,sans-serif">']
-          for cx,label,val in [(160,'CURRENT STREAK',run),(450,'BEST IN GRID',best),(740,'ACTIVE DAYS',len(days))]:
-              out.append(f'<text x="{cx}" y="28" fill="#9dbddd" font-size="13" letter-spacing="2">{label}</text>')
-              unit = 'day' if val == 1 else 'days'
-              out.append(f'<text x="{cx}" y="59" fill="#e6f6ff" font-size="24" font-weight="bold">{val} {unit}</text>')
-          out.append('</g>')
+          out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="900" height="156">',
+                 '<rect width="900" height="156" rx="16" fill="#0b172a"/>']
           left = (900-16*(len(weeks)-1))/2
           colors = dict(NONE='#1d304a', FIRST_QUARTILE='#145daa', SECOND_QUARTILE='#148fde', THIRD_QUARTILE='#29c4f5', FOURTH_QUARTILE='#75f0ff')
           for (x,y),d in cells.items():
               color = colors[d['contributionLevel']]
-              out.append(f'<rect x="{left+16*x-6}" y="{76+16*y}" width="12" height="12" rx="3" fill="{color}">')
+              out.append(f'<rect x="{left+16*x-6}" y="{24+16*y}" width="12" height="12" rx="3" fill="{color}">')
               if (x,y) in hits:
                   t = hits[x,y]/steps
                   out.append(f'<animate attributeName="fill" values="{color};#1d304a;{color}" keyTimes="0;{t:.6f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/>')
               out.append('</rect>')
-          route = 'M'+' L'.join(f'{left+16*x},{82+16*y}' for x,y in path)
+          route = 'M'+' L'.join(f'{left+16*x},{30+16*y}' for x,y in path)
           for i in reversed(range(7)):
               r = 7.6-i*.65
               color = '#fff5c6' if not i else '#ffb547'
