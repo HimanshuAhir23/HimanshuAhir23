@@ -19,11 +19,11 @@
 
 I built WayTogether so colleagues can find people with similar commutes while keeping control over who can message them.
 
-| Step | How the Django REST API handles it |
+| Step | How it works in Django |
 | :--- | :--- |
-| **Verify** | An admin approves membership before a user can join an organization. |
-| **Match** | A weighted score ranks potential commute partners by route overlap. |
-| **Connect** | Chat opens only after both people accept the match. |
+| [Verify](https://github.com/HimanshuAhir23/WayTogether/blob/main/verification/views.py) | Organization admins review verification requests and approve or reject them. |
+| [Match](https://github.com/HimanshuAhir23/WayTogether/blob/main/matching/services.py) | The score combines destination proximity (40%), starting point proximity (35%) and departure window overlap (25%). |
+| [Connect](https://github.com/HimanshuAhir23/WayTogether/blob/main/chat/views.py) | Only participants in an accepted connection can exchange messages. |
 
 ## Google Business Profile tools
 
@@ -31,5 +31,10 @@ I built WayTogether so colleagues can find people with similar commutes while ke
 | :--- | :--- |
 | [Review Intelligence](https://github.com/HimanshuAhir23/GBP-Review-Intelligence-Agent) | Separates feedback by topic with Gemini. A review like “Great food, slow service” gives a positive signal for food and a negative one for service. |
 | [Review Response](https://github.com/HimanshuAhir23/gbp-intelligent-review-response-agent) | Flags replies that repeat the meaning of earlier responses and sends drafts for human approval. |
+
+## More Python projects
+
+- [WanderWise](https://github.com/HimanshuAhir23/personalized-travel-itinerary-planner) · A FastAPI itinerary planner with a demo mode for exploring travel budgets and preferences.
+- [NeuroTrace](https://github.com/HimanshuAhir23/neurotrace) · A Chrome extension sends tab events to a Django Channels dashboard over a local connection.
 
 [Browse all repositories →](https://github.com/HimanshuAhir23?tab=repositories)
