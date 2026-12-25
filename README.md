@@ -12,7 +12,7 @@
 <p align="center">Open to Python developer roles and software engineering internships · <a href="https://www.linkedin.com/in/himanshu-ahir-8617a52a4/">Connect on LinkedIn ↗</a></p>
 
 <p align="center">
-  <img width="100%" alt="Contribution streaks and a snake eating my GitHub contribution squares" src="https://raw.githubusercontent.com/HimanshuAhir23/HimanshuAhir23/snake-output/snake.svg">
+  <img width="100%" alt="A snake eating my GitHub contribution squares" src="https://raw.githubusercontent.com/HimanshuAhir23/HimanshuAhir23/snake-output/snake.svg?v=2">
 </p>
 
 ## [WayTogether](https://github.com/HimanshuAhir23/WayTogether) · Private commute matching
