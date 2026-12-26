@@ -10,7 +10,7 @@
 <a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="https://img.shields.io/badge/Java-C74634?style=for-the-badge&logo=openjdk&logoColor=white"></a>
 </p>
 
-<p align="center">Open to Python developer roles and software engineering internships · <a href="https://www.linkedin.com/in/himanshu-ahir-8617a52a4/">Connect on LinkedIn ↗</a></p>
+<p align="center">Open to Python developer roles and software engineering internships · <a href="https://www.linkedin.com/in/himanshu-ahir-8617a52a4/">Connect on LinkedIn ↗</a> · <a href="mailto:himanshu.ahir001@gmail.com">himanshu.ahir001@gmail.com</a></p>
 
 <p align="center">
   <img width="100%" alt="A snake eating my GitHub contribution squares" src="https://raw.githubusercontent.com/HimanshuAhir23/HimanshuAhir23/refs/heads/snake-output/snake.svg">
