@@ -2,7 +2,7 @@
 <p align="center"><strong>Python Developer</strong> · Indore, India<br>B.Tech in Computer Science · Medi-Caps University · 2027</p>
 
 <p align="center">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<a href="https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
 <img alt="Django" src="https://img.shields.io/badge/Django-12654E?style=for-the-badge&logo=django&logoColor=white">
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-176B87?style=for-the-badge&logo=mysql&logoColor=white">
 <img alt="Celery" src="https://img.shields.io/badge/Celery-38772A?style=for-the-badge&logo=celery&logoColor=white">
@@ -40,11 +40,13 @@ I built WayTogether so colleagues can find people with similar commutes while ke
 - [WanderWise](https://github.com/HimanshuAhir23/personalized-travel-itinerary-planner) · A FastAPI itinerary planner with a demo mode for exploring travel budgets and preferences.
 - [NeuroTrace](https://github.com/HimanshuAhir23/neurotrace) · A Chrome extension sends tab events to a Django Channels dashboard over a local connection.
 
-## [Data Structures & Algorithms in Java](https://github.com/HimanshuAhir23/DSA-Java)
+## Data Structures & Algorithms in Python and Java
 
-I practice DSA in Java alongside my Python and Django projects. I compare solutions by time and space complexity and check edge cases like empty inputs and duplicate values.
+I compare solutions by time and space complexity and check edge cases like empty inputs and duplicate values.
 
-[Arrays](https://github.com/HimanshuAhir23/DSA-Java/tree/main/Array) · [Hash maps](https://github.com/HimanshuAhir23/DSA-Java/tree/main/HashMap) · [Linked lists](https://github.com/HimanshuAhir23/DSA-Java/tree/main/LinkedList) · [Binary trees](https://github.com/HimanshuAhir23/DSA-Java/tree/main/BinaryTree) · [Recursion](https://github.com/HimanshuAhir23/DSA-Java/tree/main/Recursion)
+**[Python](https://github.com/HimanshuAhir23/Python-codes)** · [LeetCode solutions](https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode) · [Longest consecutive sequence](https://github.com/HimanshuAhir23/Python-codes/blob/main/longest_consecutive)
+
+**[Java](https://github.com/HimanshuAhir23/DSA-Java)** · [Arrays](https://github.com/HimanshuAhir23/DSA-Java/tree/main/Array) · [Hash maps](https://github.com/HimanshuAhir23/DSA-Java/tree/main/HashMap) · [Linked lists](https://github.com/HimanshuAhir23/DSA-Java/tree/main/LinkedList) · [Binary trees](https://github.com/HimanshuAhir23/DSA-Java/tree/main/BinaryTree) · [Recursion](https://github.com/HimanshuAhir23/DSA-Java/tree/main/Recursion)
 
 ## Skills and tools
 
