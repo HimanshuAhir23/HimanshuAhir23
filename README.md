@@ -17,6 +17,8 @@
 
 ## [WayTogether](https://github.com/HimanshuAhir23/WayTogether) · Private commute matching
 
+[![Route matching tests](https://github.com/HimanshuAhir23/WayTogether/actions/workflows/route-matching.yml/badge.svg?branch=main)](https://github.com/HimanshuAhir23/WayTogether/actions/workflows/route-matching.yml)
+
 I built WayTogether so colleagues can find people with similar commutes while keeping control over who can message them.
 
 | Step | How it works in Django |
