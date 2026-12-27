@@ -4,9 +4,9 @@
 <p align="center">
 <a href="https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode"><img alt="Python" src="./python.svg"></a>
 <img alt="Django" src="./django.svg">
-<img alt="MySQL" src="./mysql.svg">
-<img alt="Celery" src="./celery.svg">
-<img alt="Redis" src="./redis.svg">
+<img alt="Database" src="./database.svg">
+<img alt="Background Jobs" src="./background-jobs.svg">
+<img alt="Caching" src="./caching.svg">
 <a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="./java.svg"></a>
 </p>
 
