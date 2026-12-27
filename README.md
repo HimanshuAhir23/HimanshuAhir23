@@ -2,12 +2,12 @@
 <p align="center"><strong>Python Developer</strong> · Indore, India<br>B.Tech in Computer Science · Medi-Caps University · 2027</p>
 
 <p align="center">
-<a href="https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
-<img alt="Django" src="https://img.shields.io/badge/Django-12654E?style=for-the-badge&logo=django&logoColor=white">
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-176B87?style=for-the-badge&logo=mysql&logoColor=white">
-<img alt="Celery" src="https://img.shields.io/badge/Celery-38772A?style=for-the-badge&logo=celery&logoColor=white">
-<img alt="Redis" src="https://img.shields.io/badge/Redis-B32E24?style=for-the-badge&logo=redis&logoColor=white">
-<a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="https://img.shields.io/badge/Java-C74634?style=for-the-badge&logo=openjdk&logoColor=white"></a>
+<a href="https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode"><img alt="Python" src="./python.svg"></a>
+<img alt="Django" src="./django.svg">
+<img alt="MySQL" src="./mysql.svg">
+<img alt="Celery" src="./celery.svg">
+<img alt="Redis" src="./redis.svg">
+<a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="./java.svg"></a>
 </p>
 
 <p align="center">Open to Python developer roles and software engineering internships · <a href="https://www.linkedin.com/in/himanshu-ahir-8617a52a4/">Connect on LinkedIn ↗</a> · <a href="mailto:himanshu.ahir001@gmail.com">himanshu.ahir001@gmail.com</a></p>
