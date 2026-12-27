@@ -1,13 +1,13 @@
 <h1 align="center">Himanshu Ahir</h1>
-<p align="center"><strong>Python Developer</strong> · Indore, India<br>B.Tech in Computer Science · Medi-Caps University · 2027</p>
+<p align="center"><strong>Python Developer | Full-Stack Developer</strong> · Indore, India<br>B.Tech in Computer Science · Medi-Caps University · 2027</p>
 
 <p align="center">
 <a href="https://github.com/HimanshuAhir23/Python-codes/tree/main/Leetcode"><img alt="Python" src="./python.svg"></a>
+<a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="./java.svg"></a>
 <img alt="Django" src="./django.svg">
 <img alt="Database" src="./database.svg">
 <img alt="Background Jobs" src="./background-jobs.svg">
 <img alt="Caching" src="./caching.svg">
-<a href="https://github.com/HimanshuAhir23/DSA-Java"><img alt="Java" src="./java.svg"></a>
 </p>
 
 <p align="center">Open to Python developer roles and software engineering internships · <a href="https://www.linkedin.com/in/himanshu-ahir-8617a52a4/">Connect on LinkedIn ↗</a> · <a href="mailto:himanshu.ahir001@gmail.com">himanshu.ahir001@gmail.com</a></p>
